@@ -1,0 +1,87 @@
+/* app.tailwind.css: Tailwind source for ALL portal styles.
+   Build with `npm run css` (or `npm run css:watch`); output goes to public/css/app.css (committed).
+   Design tokens live in @theme below. Brand colours are placeholders; replace with the company's colours.
+   In JS, always write full class names (never build them from pieces) so Tailwind can find them. */
+
+@import "tailwindcss" source(none);
+@source "../../public";
+
+/* `static` emits every token as a CSS variable on :root, so plain CSS/JS can use var(--…) too. */
+@theme static {
+  /* Brand (placeholders: set to {{BRAND_PRIMARY}}, {{BRAND_ACCENT}}, {{BRAND_BG}}) */
+  --color-brand-primary: #1f3a8a;
+  --color-brand-primary-hover: #1a3175;
+  --color-brand-accent: #f59e0b;
+  --color-brand-bg: #f4f6fb;
+
+  /* Status (green is reserved for WhatsApp and success) */
+  --color-success: #16a34a;
+  --color-whatsapp: #25d366;
+  --color-danger: #dc2626;
+  --color-danger-bg: #fef2f2;
+  --color-warning: #b45309;
+
+  /* Surfaces and text */
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-line: #dfe3ec;
+  --color-ink: #111827;
+  --color-ink-muted: #5b6475;
+  --color-focus: #2563eb;
+
+  /* Shape */
+  --radius-control: 12px;
+  --radius-card: 18px;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.08);
+
+  /* Type */
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Outfit', 'Inter', system-ui, sans-serif;
+
+  /* Motion */
+  --animate-shake: shake 0.4s ease;
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-8px); }
+    40% { transform: translateX(8px); }
+    60% { transform: translateX(-5px); }
+    80% { transform: translateX(5px); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg font-body text-[15px] leading-normal text-ink antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-heading leading-tight;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* Background mount (pattern supplied by the site owner; see public/js/background.js) */
+  .background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  body > :not(.background) {
+    position: relative;
+    z-index: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

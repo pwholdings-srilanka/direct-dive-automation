@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WhatsApp Invoice Portal</title>
+  <link rel="icon" href="/img/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/app.css">
+  <script src="/js/background.js" defer></script>
+</head>
+<body>
+  <!-- Temporary home page (step 1). Step 2 replaces it with the dashboard shell. -->
+  <main class="grid min-h-screen place-items-center px-4 py-6">
+    <section class="w-full max-w-[420px] rounded-card border border-line bg-surface px-4 py-6 text-center shadow-card min-[401px]:p-8">
+      <h1 class="mb-2 text-[1.6rem] font-semibold">Logged in</h1>
+      <p class="mb-6 text-ink-muted">You're in. The rest of the portal is coming in the next steps.</p>
+      <form method="post" action="/logout">
+        <button type="submit" class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center rounded-control border border-brand-primary bg-brand-primary px-5 py-2.5 text-[15px] font-semibold text-white transition-colors hover:bg-brand-primary-hover">Log out</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
