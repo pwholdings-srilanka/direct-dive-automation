@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Log in · WhatsApp Invoice Portal</title>
-  <link rel="icon" href="/img/icon.png">
+  <title>Log in · Direct Drive WhatsApp Invoice Portal</title>
+  <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap">
@@ -13,21 +13,21 @@
   <script src="/js/login.js" defer></script>
 </head>
 <body>
-  <main class="grid min-h-screen place-items-center px-4 py-6">
-    <section class="w-full max-w-[420px] rounded-card border border-line bg-surface px-4 py-6 text-center shadow-card min-[401px]:p-8" aria-labelledby="login-title">
-      <img class="mx-auto mb-4 block size-16 object-contain" src="/img/logo.png" alt="" width="64" height="64">
+  <main class="grid min-h-screen place-items-center p-5 min-[401px]:p-10">
+    <section class="w-full min-w-0 max-w-150 rounded-card border-2 border-brand-primary bg-transparent px-5 py-9 text-center shadow-none min-[401px]:px-14 min-[401px]:py-14" aria-labelledby="login-title">
+      <img class="mx-auto mb-5 block h-14 w-auto max-w-full" src="/img/logo.svg" alt="Direct Drive Automotive" width="203" height="56">
       <h1 id="login-title" class="mb-2 text-[1.6rem] font-semibold">WhatsApp Invoice Portal</h1>
       <p class="text-ink-muted">Enter your 6-digit passcode to continue.</p>
 
       <form id="login-form" class="mt-6" novalidate>
-        <fieldset id="otp" class="flex justify-center gap-1.5 min-[401px]:gap-2">
+        <fieldset id="otp" class="flex min-w-0 justify-center gap-1.5 min-[401px]:gap-3">
           <legend class="sr-only">Passcode</legend>
-          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-[1.5px] border-line bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1" required>
-          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-[1.5px] border-line bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 2" required>
-          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-[1.5px] border-line bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 3" required>
-          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-[1.5px] border-line bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 4" required>
-          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-[1.5px] border-line bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 5" required>
-          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-[1.5px] border-line bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 6" required>
+          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-2 border-brand-primary bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-16 min-[401px]:w-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1" required>
+          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-2 border-brand-primary bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-16 min-[401px]:w-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 2" required>
+          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-2 border-brand-primary bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-16 min-[401px]:w-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 3" required>
+          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-2 border-brand-primary bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-16 min-[401px]:w-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 4" required>
+          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-2 border-brand-primary bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-16 min-[401px]:w-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 5" required>
+          <input class="otp-box h-[50px] w-12 min-w-0 shrink rounded-control border-2 border-brand-primary bg-surface-muted text-center font-heading text-xl font-semibold text-ink caret-brand-primary focus:border-brand-primary focus:bg-surface focus:outline-none focus:ring-3 focus:ring-brand-primary/25 disabled:opacity-70 min-[401px]:h-16 min-[401px]:w-14 min-[401px]:text-2xl" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 6" required>
         </fieldset>
 
         <div id="login-message" class="my-3 min-h-6 text-sm text-danger" role="alert" aria-live="assertive"></div>
