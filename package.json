@@ -15,10 +15,14 @@
     "css:watch": "tailwindcss -i src/styles/app.tailwind.css -o public/css/app.css --watch"
   },
   "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.1",
+    "axios": "^1.22.0",
     "better-sqlite3": "^13.2.0",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "express-session": "^1.19.0"
+    "express-session": "^1.19.0",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
